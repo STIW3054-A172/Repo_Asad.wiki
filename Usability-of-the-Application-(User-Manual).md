@@ -20,3 +20,7 @@ User Manual
 
 ![](https://i.imgur.com/8yTuBIm.jpg)
 
+6. Output
+
+![](https://i.imgur.com/kbCIfwf.jpg)
+
