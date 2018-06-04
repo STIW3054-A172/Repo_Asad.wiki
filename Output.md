@@ -1,7 +1,7 @@
 # TWITTER LIVE STREAMING
 
-Repo_Asad/output1.PNG
+![](https://i.imgur.com/pfbR6j4.png)
 
 # TWEET ANALYSIS
 
-Repo_Asad/output2.PNG
+![](https://i.imgur.com/dCIMDxF.png)
