@@ -14,7 +14,7 @@ User Manual
 
 4. Insert your own twitter's consumer key.
 
-![](https://i.imgur.com/9ICmjfq.jpg)
+![](https://i.imgur.com/DGSvAPq.jpg)
 
 5. Run the project.
 
